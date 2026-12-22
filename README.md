@@ -1,5 +1,8 @@
 # 📸 ScreenCrawl - Website Screenshot & Video Crawler
 
+> [!NOTE]
+> This is an older personal project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
+
 A powerful web-based tool that crawls websites and captures full-page screenshots or scroll videos of every internal page. Perfect for visual documentation, archival, testing, and auditing.
 
 ![Node.js](https://img.shields.io/badge/Node.js-18+-green?logo=node.js)
